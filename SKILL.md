@@ -5,6 +5,8 @@ description: "Write, revise, and review research papers for readers. Use for con
 
 # Research Paper Writing
 
+> This edition is written in Chinese. For English instructions and examples, see the [English edition for Claude and Codex](https://github.com/BlueSocksFFF/research-paper-writing/blob/english/SKILL.md).
+
 让读者沿着清楚的论证理解问题、技术和证据，最后获得一项有价值的新认识。提高表达力度，同时保持科学事实、贡献归属与结论范围准确。
 
 适用于方法、理论、实证、数据集和 benchmark 等研究论文。先识别贡献类型，按用户当前任务和已有授权开展写作、局部编辑或审查。句子级修改不自动扩展成全文重构。科研论文以外的材料不默认套用整套章节结构。

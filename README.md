@@ -1,5 +1,9 @@
 # research-paper-writing
 
+**中文原版** · [English edition for Claude and Codex](https://github.com/BlueSocksFFF/research-paper-writing/tree/english) · [Download the English ZIP for Claude](https://github.com/BlueSocksFFF/research-paper-writing/raw/refs/heads/english/dist/research-paper-writing.zip)
+
+The default branch contains Chinese instructions and reference guides. For an English-only workflow in Claude or Codex, use the [English edition](https://github.com/BlueSocksFFF/research-paper-writing/tree/english#install-the-english-edition).
+
 我把自己在用 Codex 写论文的过程中反复遇到的问题，整理成了这个写作 skill。
 
 有时我只想让 Codex 改顺一句英文，改完再和结果表一对，才发现“平均有提升”变成了“在各个条件下都有提升”。还有些摘要把模型、数据集和实验列得很全，读到最后，我还是说不清这篇论文到底发现了什么。
@@ -20,7 +24,20 @@
 
 这里我会保留第二句。读者如果主要处理长查询，只看总体平均值就会做出不同的判断。
 
-## 安装到 Codex
+## 选择语言和安装方式
+
+当前 `main` 分支的写作指令和参考材料以中文编写，可以用来修改英文论文。希望指令、示例和反馈都使用英语时，推荐选择独立的 [`english` 分支](https://github.com/BlueSocksFFF/research-paper-writing/tree/english)。两个版本都叫 `research-paper-writing`，在同一个工具中选择一版即可。
+
+### 在 Claude 中使用英文版
+
+- **Claude 网页版或桌面版**可以直接[下载英文安装包](https://github.com/BlueSocksFFF/research-paper-writing/raw/refs/heads/english/dist/research-paper-writing.zip)，在 **Customize → Skills** 中上传并启用。
+- **Claude Code** 用户可以运行下面的命令，安装后输入 `/research-paper-writing` 并说明写作任务。
+
+```sh
+git clone --depth 1 --single-branch --branch english https://github.com/BlueSocksFFF/research-paper-writing.git "$HOME/.claude/skills/research-paper-writing"
+```
+
+### 在 Codex 中使用中文版
 
 在终端里运行下面的命令，把本仓库克隆到个人技能目录。仓库根目录就有 [SKILL.md](SKILL.md)，无需安装额外依赖。
 
