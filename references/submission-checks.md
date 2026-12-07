@@ -1,40 +1,40 @@
-# 科学写作的一致性与投稿检查
+# Scientific consistency and submission checks
 
-用于当前任务涉及的公式、图表、引用或投稿前审查。先修复影响科学含义和理解的错误，再处理外观；局部修改只检查受影响位置及其必要关联，不默认启动全文审计。正式投稿模板、适用标准和明确的用户要求决定具体格式；有冲突时指出，不悄悄混用。
+Use the sections that matter to the request. Address errors that affect meaning or understanding first. For a local edit, check the changed passage and its dependencies. Resolve formatting against the venue template, applicable standards, and the author's instructions. Flag conflicts.
 
-## 符号、缩写与公式
+## Symbols, abbreviations, and equations
 
-- 新符号首次使用时给出含义，按理解需要说明标量/向量/矩阵、维度、索引范围、单位或成立条件。可在公式前定义，也可在公式后用 where 等自然连接；已有清楚定义不必重复。
-- 必要缩写先写全称再给缩写。摘要与正文分别核查，独立阅读的图注按需要解释。标准单位符号不机械当作普通缩写展开。
-- 核对同一量在正文、公式、轴标签、图例、表头和附录中的字母、上下标、大小写及粗斜体语义。改名之前确认指代相同，不能把不同量误合并。
-- 公式编号、正文引用和推导顺序对应。按数学关系选择对齐、多行、子编号或括号；一组公式不自动意味着分段函数，依次计算也不自动需要左大括号。
-- 数学排版区分变量、单位、文字标签和标准算子。物理量符号通常斜体，单位正体；下标依含义区分变量与描述标签。LaTeX 中使用合适的数学命令，避免把描述词意外排成字母相乘。[NIST 的 SI 符号与排版说明](https://www.nist.gov/pml/special-publication-330/sp-330-section-5)给出相关原则；特殊数学对象还需遵守领域约定。
+- Define each new symbol when it first appears. Include whether it is a scalar, vector, or matrix and give dimensions, index ranges, units, and conditions when needed. A definition can appear just before or after an equation. Avoid repeating a definition that is already clear.
+- Spell out unfamiliar abbreviations on first use. Check the abstract and body separately. Explain terms in captions that must stand alone. Standard unit symbols generally need no expansion.
+- Trace the same quantity through prose, equations, axis labels, legends, table headings, and appendices. Check letters, subscripts, superscripts, case, boldface, and italics. Verify that two symbols refer to the same object before merging them.
+- Match equation numbers to references and derivation order. Choose alignment, line breaks, subnumbers, and braces according to the mathematics. Reserve cases notation for genuine alternatives.
+- Distinguish variables, units, text labels, and standard operators. Physical quantities usually take italic symbols and units take upright symbols. A subscript may denote a variable or a descriptive label. Use appropriate LaTeX commands so a word does not look like a product of variables. See [NIST's guidance on SI notation](https://www.nist.gov/pml/special-publication-330/sp-330-section-5) and follow field conventions for specialized objects.
 
-## 数值与单位
+## Numbers and units
 
-- 同一物理量采用一致且明确的单位，转换时同步换算数值和相关图表；无量纲量也需定义。不要为外观统一改变有效数字或不确定性含义。
-- SI 数值与单位符号通常用空格分开，如 `10 ms`、`25 °C`；平面角的度、分、秒是例外，如 `30°`。避免数值和单位在行末拆开。其他符号依适用规范核查，不将一条替换规则施加到所有数字。[NIST 第 7.2 节](https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values)说明这些空格规则。
+- State the unit for each quantity. Convert the values, figures, and tables together when changing units. Define dimensionless quantities too. Preserve meaningful precision and the interpretation of uncertainty.
+- In SI notation, normally separate a value from its unit symbol with a space, as in `10 ms` and `25 °C`. Degrees, minutes, and seconds of plane angle are exceptions, as in `30°`. Keep the number and unit together across line breaks. Check other symbols against the appropriate style. See [NIST SP 811, section 7.2](https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values).
 
-## 图、图例与子图
+## Figures, legends, and panels
 
-- 在最终版面尺寸检查同类图的边框、背景网格、线宽、字体与字号层级。统一视觉约定，允许有意义的区别；网格不能压过数据。
-- 图例名称与正文对象可一一对应，变量上下标与公式一致；不能留下软件默认名称或只有作者理解的代号。
-- 图中的 `(a)`、`(b)` 等标签与图注、正文引用逐一对应。标点和大小写采用同一套风格，但不为统一破坏句法或专名。
-- 字体遵从目标要求并确保可读；正文与图内文字可以有合理的不同。新罗马不是通用审稿门槛。色觉可访问性继续按主文件检查，不能由字体或统一配色代替。
+- Inspect comparable figures at their final size. Check borders, grids, line weights, typefaces, and the hierarchy of text sizes. Let meaningful differences remain. Keep grids visually secondary to data.
+- Match legend entries to objects in the text. Check variable subscripts and superscripts against equations. Replace plotting defaults and private shorthand.
+- Match panel labels such as `(a)` and `(b)` to the caption and in-text references. Follow a consistent approach to punctuation and capitalization while preserving proper names and grammar.
+- Follow the venue's font requirements and check legibility. Body and figure fonts can differ for a reason. Treat a preference for Times New Roman as a style choice unless the venue requires it. Check grayscale and color accessibility separately.
 
-## 引用内容与书目格式
+## Citations and bibliography
 
-- 分开检查“引文是否支持该主张”和“书目条目是否规范”。背景综述可建立入口；关键 gap、方法归属与事实主张应核对直接相关的原始材料。
-- 在可访问来源中核实作者、题名、年份及对应文献身份，再按目标样式处理作者缩写、作者列表或 et al.、刊名缩写、卷期、页码或文章号、DOI 等适用字段。缺失信息标为待核实，不补造；不同文献类型不强制具有相同字段。
-- 文内引文、文末条目及交叉引用正确对应。通过项目已有的书目样式统一输出，不逐条手工制造不一致。
+- Check whether the source supports the claim and whether the bibliography entry is formatted correctly as two separate tasks. Reviews can introduce an area. Verify key claims about research gaps, method attribution, and facts against the closest primary sources.
+- Verify the work's identity, authors, title, and year from accessible sources. Apply the target style to author initials and lists, use of "et al.", journal names, volume, issue, pages or article numbers, and DOI where applicable. Flag missing information for verification. Never guess a field.
+- Match in-text citations to bibliography entries and check cross-references. Use the project's bibliography style to keep the output consistent.
 
-## AI 改写后的语义复核
+## Meaning after an AI-assisted revision
 
-- 对照原始材料，检查修改是否改变机制、实验角色、因果力度、比较对象、数字、适用范围或贡献归属。新加解释必须有材料支持，待检验解释保持假设身份。
-- 检查相邻段落和必要的跨节引用，防止局部改写导致定义冲突、方法与结果角色混淆。允许合理的合并章节与结果预告。
-- 清除内部修订说明、提示词残留及草稿编号；保留复现需要的版本标识。删除内容后检查其残留引用，避免把删改指令写成论文声明。
-- 标题大小写、时态、连字符和图注标点按含义与目标风格处理，不靠机械替换“去 AI 化”。
+- Compare the revision with the underlying material. Check mechanisms, data roles, causal language, comparators, values, scope, and credit. Require evidence for any added explanation and preserve the status of hypotheses.
+- Read neighboring paragraphs and relevant cross-references. Look for conflicting definitions and design rationales that depend on results introduced later. Combined sections and previews are fine when readers can follow the reasoning.
+- Remove editing instructions, prompt fragments, and internal draft numbers. Preserve versions needed for reproduction. After a deletion, check for stale references or prose that describes the deletion itself.
+- Choose title case, tense, hyphens, and caption punctuation for meaning and style. Mechanical edits aimed at making the text look less machine-written can change the science.
 
-## 交付范围
+## Report the scope of the check
 
-报告实际发现的主要问题及修改，注明尚未核实的资料。没有检查的项目不声称通过。源文件检查不能代替最终版面的视觉检查；只有格式或交叉引用受影响时，才做相应构建与页面检查。格式整齐不证明科学成立，也不保证录用。
+List the material issues, the changes made, and anything still unverified. Distinguish a source review from visual inspection of the rendered pages. Build the document and inspect the affected pages when layout or cross-references may have changed. Report only checks you actually performed. A polished manuscript still needs scientific review.

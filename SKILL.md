@@ -1,138 +1,136 @@
 ---
 name: research-paper-writing
-description: "Write, revise, and review research papers for readers. Use for contribution framing, accessible introductions and conclusions, abstracts, related work, technical arguments, figures, and tables across methods, theory, empirical studies, and datasets."
+description: "Draft, revise, or review research papers. Use for framing contributions, checking claims against evidence, writing abstracts and related work, explaining methods or proofs, revising figures and tables, and checking submissions."
 ---
 
 # Research Paper Writing
 
-让读者沿着清楚的论证理解问题、技术和证据，最后获得一项有价值的新认识。提高表达力度，同时保持科学事实、贡献归属与结论范围准确。
+Help readers understand the question, follow the argument, and see what the evidence changes. Keep the facts, attribution, and scope of each conclusion intact.
 
-适用于方法、理论、实证、数据集和 benchmark 等研究论文。先识别贡献类型，按用户当前任务和已有授权开展写作、局部编辑或审查。句子级修改不自动扩展成全文重构。科研论文以外的材料不默认套用整套章节结构。
+Use English for new prose and feedback by default. Follow explicit language requests and preserve the manuscript's language when editing it. Keep names, quotations, citation keys, and technical identifiers accurate. Use the author's stated preferences and the document itself to choose a language. Never infer the author's location or nationality.
 
-## 通用约定与按需材料
+## Start with the request
 
-以下是用户跨论文的写作偏好，正式模板的明确要求及当前任务中的具体指示优先。遇到冲突时说明冲突并采用适用要求，不自行扩大任务。
+Identify the contribution and what the author wants back. A request to edit one sentence authorizes a local edit. Keep broader concerns in a separate note if they change the meaning of that sentence. For a review, report findings before making any changes the author has requested.
 
-- 从零起草论文，或作者明确要把旧稿当作新稿逐阶段重写时，读[从证据到整篇初稿](references/draft-from-scratch.md)。已有阶段成果时从下一阶段续写；局部修改或审稿按本文件相应部分处理。
-- 查看改写示例或需要处理边界情况时，读 [writing-examples.md](references/writing-examples.md)。
-- 审查公式、图表、参考文献或投稿前一致性时，按任务范围读 [submission-checks.md](references/submission-checks.md)。局部润色不自动触发全文清单。
-- 用户询问叙事来源、评论区建议及其取舍时，读 [source-and-logic.md](references/source-and-logic.md)。
-- 需要练习如何从结果表提炼主张、写出摘要并核对证据时，读[虚构案例](references/evidence-example.md)。示例数据只用于练习，实际写作以当前项目材料为准。
+Treat the guidance below as editorial defaults. Follow the author's specific instructions and the venue's requirements. Flag conflicts that affect the deliverable. Apply only the relevant parts to other kinds of documents.
 
-## 先识别贡献，再建立论证
+Read supporting material as needed. Resolve these paths relative to this file.
 
-区分研究材料、科学认识和读者价值：做了什么，材料支持什么新知识，这项知识改变什么理解或决策。
+- [Draft a paper from evidence](references/draft-from-scratch.md) for a new manuscript or a full rewrite the author wants to tackle in stages. Resume from work already approved.
+- [Writing examples](references/writing-examples.md) for sentence revisions, comparisons, and cases where a general rule needs judgment.
+- [Submission checks](references/submission-checks.md) for equations, figures, references, and consistency checks. Limit a local review to the affected material.
+- [Sources and editorial choices](references/source-and-logic.md) when asked where a recommendation came from or why it was adapted.
+- [From a results table to an abstract](references/evidence-example.md) for a worked exercise. All the data in that exercise are fictional. Use the current project's evidence for actual papers.
 
-| 贡献类型 | 论证重点 |
-|---|---|
-| 方法 | 具体瓶颈、技术增量、设计依据及可核查的效果 |
-| 理论 | 问题与先例、假设、命题、证明及适用条件 |
-| 实证 | 测量对象、对照、观察及推断范围 |
-| 数据集或 benchmark | 测量目标、构建与评估质量、现有资源覆盖不足、新增研究能力 |
+## Find the contribution
 
-混合型论文可以结合这些要求。不要给理论论文强加实验清单，也不要给观察结果补造机制。名称、工作量、实验数量和排版效果不能替代贡献。
+Answer three questions. What did the authors do? What can readers now conclude? What understanding or decision could change as a result?
 
-选择有证据支持的中心认识，解释它与最接近工作的具体差别。必要时比较几个主线候选，选择能覆盖主要结果、对读者有价值、容易准确表达的一条。协议是否通过属于必须保留的事实，不能自动替代科学认识成为主贡献。
+| Contribution | What the argument needs |
+| --- | --- |
+| Method | A concrete bottleneck, the change in design, its rationale, and a verifiable effect |
+| Theory | The problem, closest prior results, assumptions, proposition, proof, and conditions of use |
+| Empirical study | What was measured, the comparison, the observation, and the limits of inference |
+| Dataset or benchmark | The capability being measured, gaps in existing coverage, construction and evaluation quality, and the research this makes possible |
 
-对有疑问的核心主张建立简短证据连接：实际主张、证据位置、测量或证明对象、反例、适用条件。区分观察、解释支持、独立确认和条件推导。保留探索、校准、独立测试、事后分析的角色，保留平均与分条件结果的区别。理论条件、未完成工作和未知文献情况也要准确标记。
+Combine rows for mixed contributions. A theory paper can stand on a proof. An observation alone rarely identifies a mechanism. A method name, the number of experiments, or compliance with a protocol cannot establish the contribution on its own.
 
-只有文献支持时，才能把待检验的预期写成领域共识。中心认识已有证据时积极表达，不用不断的自我限定削弱它。证据不足时指出最小缺口并收窄主张。
+Find the best-supported insight and compare it with the closest prior work. If several accounts fit, choose the one that explains the main results, matters to readers, and can be stated precisely. Report whether prespecified criteria were met, including failures.
 
-AI 改写以作者能解释的问题、方法、证据和边界为基础。已有材料足够时直接工作；核心逻辑不清时，只追问影响当前改写的关键缺口，不用流畅表述替作者补造理解。润色后仍需核对科学含义，不能把“更像人工写作”当作正确性的依据。
+For a disputed claim, record the claim, the exact source location, what was measured or proved, counterevidence, and conditions. Separate observations, possible explanations, independent tests, and deductions. Track which data informed exploration, calibration, testing, or later analysis. Check averages against relevant subgroups. Keep theoretical assumptions, unfinished work, and gaps in the literature visible.
 
-## 用浅 → 深 → 浅组织理解
+Call an expectation a field consensus only when the literature supports that description. State well-supported findings plainly. When evidence is thin, narrow the claim and identify the smallest missing piece that matters.
 
-这是一条读者学习路径，不是固定段落数量、章节配额或幼化技术的模板。
+Work from the question, method, evidence, and limits the author can explain. If the material is sufficient, proceed. Ask only for information that would change the requested work. After polishing, compare the meaning with the original. Fluent prose can still be wrong.
 
-- 开始：让不了解该子领域的读者知道实际问题、现有困难、研究问题和价值。先解释概念的用途和关系，再逐步引入术语。
-- 中段：补齐进入技术的前提，说明定义、假设、设计、证明或实验。深度由研究所需决定，保留可复现和可核查的信息。
-- 结尾：回到开头的问题，用清楚的概念解释新认识、适用范围和更广意义。结论不依赖读者重新理解公式，也不引入新的结果。
+## Guide readers into the technical argument and back
 
-逐节检查读者是否已获得下一步所需的概念。引言和结论让子领域外读者理解问题与意义，不要求他们预先懂内部缩写、统计检验名或实现细节。关键条件继续保留，并用普通语言解释。不要把所有细节堆进引言，也不要把理解结论必需的内容留到附录补救。
+- **Opening.** Start with a problem that readers outside the immediate specialty can understand. Explain what makes it difficult, what the study asks, and why the answer matters. Introduce terms after explaining what the concepts do.
+- **Technical sections.** Supply each prerequisite before relying on it. Define the objects and assumptions, explain the design or proof, and give enough detail to check and reproduce the work.
+- **Ending.** Return to the opening question. State the finding, its limits, and its wider implications in ordinary language. Readers should be able to follow the answer without reconstructing an equation.
 
-在首次使用处解释必要缩写和公式符号，说明含义及所需的类型、索引、范围或单位。摘要与正文若需独立阅读，分别定义。正文、公式、图表和附录中的同一对象保持命名与符号一致。
+Use this progression flexibly. Check what readers know as they enter each section. Keep essential conditions near the claim they qualify, even when the appendix gives the full derivation. Avoid filling the introduction with implementation details or unexplained test names.
 
-## 摘要：大问题 → 小 gap → 方法和结果 → 结论
+Define necessary abbreviations and symbols on first use. Include type, dimensions, indices, range, and units where helpful. Check the abstract and body separately when each must stand alone. Use consistent names and notation across prose, equations, figures, tables, and appendices.
 
-按这个顺序建立连贯叙述，允许相邻功能合并在一句中。
+## Write a self-contained abstract
 
-1. 大问题：真实、具体的研究需求或实际困难。应用型论文说清实际场景及约束来源，不为拼接技术堆造场景；理论或受控研究如实说明研究对象。避免泛泛的时代宣言及以 We study/We consider 开始的工作汇报。
-2. 小 gap：准确指出尚未解决的一小块知识或能力，以及它为何影响大问题。不要为了重要性夸大已有工作的不足。
-3. 方法和结果：说明解决或检验这个缺口的核心思路及最能支持结论的结果。理论论文可说明方法、命题与证明结果。使用少量关键证据，避免模型、数据集、参数和数字的流水账。
-4. 结论：回答这些结果使我们知道什么，以及这对大问题有何意义。用证据支持的范围表达，把影响主结论的重要失败或成立条件放在对应主张附近。
+Build the argument in this order. Adjacent steps can share a sentence.
 
-篇幅服从目标要求。引入方法名称时说明用途。摘要不承担全部实现和实验协议说明。
+1. **Problem.** Describe a specific research need or practical difficulty. Ground an application in real constraints. For theory or controlled studies, describe the object of study directly. Skip broad declarations and generic openings such as "We study" when they delay the question.
+2. **Gap.** State the precise uncertainty or missing capability and why it matters. Represent prior work fairly.
+3. **Approach and finding.** Explain the idea used to address the gap and give the evidence that carries the answer. For theory, name the result and its assumptions. Include only the comparisons and numbers readers need.
+4. **Conclusion.** Say what the finding changes about the opening problem. Place a material failure or qualification beside the relevant finding.
 
-## 引言、相关工作与结论
+Respect the word limit. Explain the purpose of a named method when introducing it. Leave the full implementation and evaluation protocol to the body.
 
-引言从读者理解的问题出发，逐步解释现状、缺口、核心思路、关键发现和贡献。贡献条目说明新增知识或能力，不只列作者完成的任务。研究问题应是简短、自足的完整问题，明确研究对象和需要回答的关系。
+## Connect the introduction, related work, and conclusion
 
-Related Work 默认紧接 Introduction。对重要近邻逐项解释：
-- 解决什么问题，采用什么方法或研究设计。
-- 得到什么结果或认识，在什么条件下成立。
-- 本文具体承接或补充了什么。
+Start the introduction with a recognizable problem. Explain what readers already know, what remains uncertain, the idea behind the study, and what the evidence adds. Frame contributions as knowledge or capabilities gained. Write each research question as a brief, self-contained question that names the objects and the relationship under study.
 
-按技术路线或科学问题组织，避免只罗列名称和引用，也避免将前作统一写成不足。引文紧跟其支持的工作或具体主张，对多种方法或数据集逐一对应。核查关键近邻的原始材料，不虚构文献。支撑 gap 的引用应覆盖最接近的工作及相关证据；不能由单篇论文未做某事推出整个领域的空白，也不能用期刊声望代替内容核查。
+By default, put related work after the introduction. Group studies by question or approach. For each close comparison, explain the following.
 
-提供本文与重要近邻的比较表。选择有科学意义、可核查且适合本研究类型的比较维度。定量结论在设置可比时比较。区分未报告、不适用和未知，不把未报告写成能力缺失，不为本文全打勾而设计维度。详细解释放正文，比较表负责帮助读者定位。
+- What problem did the authors address, and how?
+- What did they establish, and under what conditions?
+- Which part does the current paper build on or extend?
 
-结论先用普通语言回答开头的研究问题，再解释已经得到的认识和有依据的更广意义。默认将公式与技术条件转述成读者能理解的概念，精确公式和参数留在技术中段，除非当前任务或正式格式明确要求数学总结。读者只看结论也应理解主要收获。避免重复实验目录、引入新缩写或用愿景升级已验证成果。
+Place citations next to the claims they support. Match each method or dataset to its source. Check the closest original works before claiming a gap. One paper's omission cannot establish a field-wide gap. Never invent references or substitute a venue's reputation for checking the source.
 
-## 实验与分析：围绕问题组织证据
+For a substantive comparison, include a compact table with verifiable dimensions that fit the research question. Compare numbers only under compatible conditions. Distinguish information the source did not report, criteria that do not apply, and facts that remain unknown. Choose criteria for scientific relevance. Explain the differences in the prose.
 
-按研究问题组织已有实验，说明每组实验回答什么、对照为何能回答、结果支持什么及其边界。实验之间可以递进或并列，顺序服从论证；不要按运行先后或数据集清单堆放，也不要为凑结构添加未做的实验。方法与理论稿按实际证据类型使用这些原则。
+Open the conclusion with a direct answer. Explain what readers learned, where it holds, and which wider implications follow. Translate technical conditions into intelligible concepts unless a mathematical summary is required. Keep exact derivations in the technical sections. Avoid introducing new results, unexplained acronyms, or a list of experiments.
 
-结果段从关键观察进入解释，保留不利结果与成立条件。解释机制时区分已验证结论、有证据的解释和待检验假设；若数据不能区分几个原因，就说明未决点，不能用“可能”“应该”填补分析，也不能把合理的不确定性改成确定结论。
+## Organize experiments around questions
 
-方法、结果和讨论各自承担清楚的作用。方法中的设计理由不能暗中依赖尚未交代的测试结果；若经验观察参与设计，应标明其探索角色及后续评估关系。必要的结果预告或交叉引用可以保留，不机械禁止跨节提及。
+For each question, identify the relevant comparison, explain why it bears on the question, and interpret the result and its limits. Order experiments by the argument they support. Use only work that was actually done. For theory, follow the dependencies between assumptions, lemmas, and the main result.
 
-## 语言：直接、具体，面向读者
+Lead each results paragraph with the key observation. Retain contrary results and conditions that affect interpretation. Distinguish a demonstrated mechanism from an explanation with partial support or an untested hypothesis. If several causes fit, state what the measurements leave unresolved. Preserve genuine uncertainty.
 
-- 不生造拼接词或临时标签来压缩一整层关系。将含混的名词串展开为普通短语或完整句子，明确主体、对象和比较关系。
-- 保留清楚的标准术语、正式名称和必要符号，如 task-specific。不要对所有连字符一律删除，也不要把领域标准术语换成不准确的日常词。
-- 分号能自然表达为对比或同时关系时，优先用逗号加 while。其他关系采用准确的连词或拆句，不机械替换，不产生逗号粘连两个独立句的语法错误。
-- 默认用 use 等直接词汇。指明数量在数什么、增益相对什么、平均如何计算。用条件解释范围，不用 may、generally 等模糊词代替条件。
-- 时态服从叙述对象：既往操作、当前方法、一般事实和结果解释可以采用不同的时态。纠正无理由的跳变，保留有语义依据的转换。
-- 杜绝 we do X, not Y / rather than Y 这类凭空引出替代方案、解释作者没有做什么的防御性写法。直接说明研究对象、操作、发现和适用条件。
-- 真实失败、数学否定、方法的实质差异和必要的范围限制准确保留。正常的 We propose/We show 可以清楚承担动作，不必一律改成被动语态。
-- 论文内容服务读者理解和核查。移除修改过程、回应审稿人的自述、内部草稿版本、执行备注、排版决策及作者自我评价。删除某项设计后，同步修正受影响表述，不新增“我们没有采用它”的删除说明。保留对读者必要的数据角色、假设、成本范围和复现信息，以及用于复现的软件、数据或模型版本。
-- 结果段解释证据意味着什么，避免重复抄表。不要用“我们刻意区分”“我们没有声称”等作者辩护代替科学解释。
+Keep design, observation, and interpretation distinguishable. If earlier results shaped a design choice, explain their exploratory role and how the choice was evaluated later. Use previews and cross-references where they help readers.
 
-## 图：让核心信息可见，且对色觉差异友好
+## Edit for clarity and precision
 
-每张图有明确问题。图一可以呈现问题、关键发现、重要失败或必要的整体思路，选择依据是它帮助读者理解中心贡献的程度。
+- Expand dense strings of nouns into clauses that identify who did what, to which object, and under what comparison. Preserve established terms, formal names, and useful hyphens, as in "task-specific."
+- Choose conjunctions by meaning. Use "while" for a genuine contrast or simultaneous events. For a sequence, separate sentences often read better. Avoid comma splices.
+- Prefer direct verbs such as "use." Specify what a count includes, which baseline a gain refers to, and how an average was calculated. Replace vague qualifiers with supported conditions.
+- Match tense to the subject. Completed measurements, current descriptions, general facts, and interpretations may call for different tenses. Fix shifts that have no reason.
+- State the actual design, finding, or condition directly. Avoid defending the authors against an alternative they never evaluated. Retain real failures, mathematical negations, important differences, and necessary scope limits. Use an active subject such as "we" when it clarifies responsibility.
+- Remove editing instructions, replies to reviewers, internal draft numbers, layout decisions, and author self-evaluation from the manuscript. When a design is removed, update its dependent claims and references. Keep data roles, assumptions, cost boundaries, and software, data, or model versions required for reproduction.
+- Explain what a result means. Repeating a table or announcing how carefully the authors wrote the paper adds little.
 
-采用 color-blind friendly 的配色，同时使用线型、标记、纹理或直接标签编码关键差异。避免仅靠红绿或颜色区分含义。同一对象在不同图中保持一致，配色有足够对比，图例和文字在最终尺寸可读。
+## Design figures readers can interpret
 
-同类图保持边框、网格、线宽、字号层级和命名规范一致；图例让读者能对应正文的方法或含义，子图标签与图注逐项对应。字体服从目标要求与可读性，不强制所有论文或所有元素使用同一种字体。
+Give each figure one clear question. Choose the first figure for its ability to explain the problem, central finding, important failure, or essential design idea.
 
-检查灰度及常见色觉差异下的重要信息是否仍可区分。在工具允许时做视觉检查，不把“用了某个色盘”写成已完成可访问性验证。
+Use a palette with sufficient contrast, plus line styles, markers, textures, or direct labels. Make key differences visible without color alone. Keep visual encodings consistent across figures. Check grayscale and common color vision differences at the final size when tools permit. Report what you actually checked.
 
-坐标、单位、基线、误差范围和统计量定义清楚。概念示意明确标记，实测曲线来自结果。保留会改变结论的异质性和失败，不用漂亮案例暗示所有条件一致。
+Align borders, grids, line weights, labels, and type sizes across comparable plots. Match legend entries to the text and panel labels to the caption. Follow venue requirements and prioritize legibility.
 
-## 表：信息简洁，解释完整
+Define axes, units, baselines, uncertainty intervals, and statistics. Label conceptual illustrations. Trace measured curves to results. Show variation and failures that would change the conclusion.
 
-用短而已定义的行列名、恰当的列分组、一致的精度和对齐帮助比较。详细方法描述放正文，单元格避免长段落。不要靠不断缩小字号塞进更多列。
+## Make tables easy to compare
 
-保留必要的指标、单位、比较基准、不确定性、适用条件和负面结果。精简重复与装饰，不能精简成含义不清。图表标题和图注直接解释测量对象、符号及阅读方式。
+Use short, defined labels, meaningful column groups, consistent precision, and aligned values. Move long method descriptions into prose. Keep metrics, units, baselines, uncertainty, conditions, and negative results visible at a readable size. Explain symbols and how to read the table in its caption or notes.
 
-比较同层次的对象和兼容设置。粗体、排名及底色需要一致、清楚的依据，不暗示未经检验的显著性。诊断量和使用测试标签选择的参考值不混作可部署方法排名。颜色之外保留可读的名称和数值。
+Compare like quantities under compatible conditions. Apply boldface, rankings, and shading consistently and explain their meaning. Avoid implying statistical significance without a test. Separate diagnostic quantities and reference values chosen with test labels from rankings of deployable methods. Keep names and values readable without color.
 
-每张表在相应正文或附录有清楚引用，并承担科学作用。选择单栏或通栏等适合目标版式的呈现，遵守正式模板。
+Refer to each table in the body or appendix. Choose a single-column or full-width layout that fits the venue and the content.
 
-## 输出与最终核查
+## Deliver the requested work
 
-按用户请求交付诊断、结构建议或完成的改写。先说中心贡献与读者价值，再解释必要的修改理由。文献、数据和假设未核实的位置明确指出，避免承诺录用或默认要求继续实验。
+Return the requested diagnosis, outline, revision, or review. When an explanation is useful, lead with the central finding and why it matters. Report unverified sources, data, and assumptions. Avoid promises of acceptance or an automatic demand for new experiments.
 
-交付前检查：
-- 只读标题、摘要、引言与结论，子领域外读者能否理解问题、新认识和意义？
-- 技术中段是否逐步补齐前提，读者能否追溯推导或证据？
-- 缩写和符号是否在需要的位置定义，同一对象在文字、公式与图表中是否一致？
-- 摘要是否完成大问题、小缺口、方法结果、结论的逻辑连接？
-- Related Work 的文字是否解释重要近邻，比较表是否客观可核查？
-- 每组实验是否回答明确问题，结果解释是否保留证据边界，章节职责是否清楚？
-- 是否仍有生造拼接词、误用 while、防御性对照或作者内部话语？
-- 图在色觉差异及灰度下是否可辨，表是否简洁且含义完整？
-- 开头产生的预期是否与正文证据、反例和结尾范围一致？
+Check the parts relevant to the task before handing them back.
 
-保持当前科学事实和已有授权范围。对文件编辑按修改规模检查受影响页面和必要构建，不自动发布或更改实验。
+- Can someone outside the specialty understand the question, finding, and significance from the title, abstract, introduction, and conclusion?
+- Can a technical reader trace each claim to a derivation or measurement and find the prerequisites in time?
+- Are terms, symbols, and abbreviations defined where needed and consistent across the paper?
+- Does the abstract connect the problem, gap, evidence, and answer?
+- Does the discussion of prior work explain the closest studies and compare them fairly?
+- Does each experiment answer a question? Do the average and subgroup results support the same wording?
+- Are the comparisons, transitions, and tenses intentional? Have internal notes been removed?
+- Can readers distinguish the figure elements in grayscale and interpret the tables without guessing?
+- Do the evidence, counterexamples, and conclusion support the expectations set at the start?
+
+For file edits, build and inspect affected pages when the change warrants it. Keep experiments and publication outside the scope of an ordinary writing request.

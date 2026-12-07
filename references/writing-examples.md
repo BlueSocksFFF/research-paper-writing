@@ -1,88 +1,94 @@
-# 写作示例与边界
+# Writing examples and limits
 
-以下是风格示例。只有原始材料支持相关科学内容时，才采用对应表述。示例不规定论文结论。
+Use these examples to guide editorial choices. Adopt a scientific statement only when the current manuscript and evidence support it.
 
-## 从压缩标签到清楚关系
+## Unpack a dense label
 
-较难理解：source-selected weight-transfer effects
+| Wording | What to do |
+| --- | --- |
+| source-selected weight-transfer effects | Spell out which weights were chosen and where they were used. |
+| the effects of applying weights chosen on earlier tasks to a new task | Use this when it accurately describes the relationship. |
+| task-specific parameters | Keep a familiar technical term when it is already clear. |
 
-更清楚：the effects of applying weights chosen on earlier tasks to a new task
+Preserve formal names and useful hyphens. Focus on the effort it takes a reader to reconstruct the relationship.
 
-可保留的标准术语：task-specific parameters
+## Choose a connector by meaning
 
-原则是降低解码负担。不要机械删除正式名称和标准连字符。
+A contrast can fit into one sentence.
 
-## 标点连接服从语义
+> Average accuracy improves, while accuracy with one example per class decreases.
 
-表达对照时：
-The average accuracy improves, while accuracy with one example per class decreases.
+A sequence often reads better in two sentences.
 
-表达顺序时：
-We estimate the parameters on the training data. We then evaluate the model on the test data.
+> We estimate the parameters on the training data. We then evaluate the model on the test data.
 
-不要把所有分号都替换成 while。顺序、原因、并列和对比需要不同的连接方式。避免用一个逗号直接连接两个独立句。
+Choose the punctuation and conjunction for the actual relationship. A mechanical replacement with "while" can turn a sequence into a contrast. A comma alone cannot join two independent clauses.
 
-## 从作者辩护到科学说明
+## Explain the design directly
 
-作者视角：
-We evaluate a fixed rule, rather than claiming that it is optimal for every task.
+An author might write the following.
 
-读者视角：
-The rule uses parameters selected on earlier tasks. We measure its accuracy on new tasks against equal weighting.
+> We evaluate a fixed rule. We make no claim that it is optimal for every task.
 
-如果确有失败，直接报告：
-The rule improves average accuracy across the evaluated tasks, while performance with one example per class decreases.
+Readers learn more from the actual comparison.
 
-最后一句保留真实结果。它没有引入作者未做的替代任务，也没有用谨慎措辞隐藏失败。
+> The rule uses parameters selected on earlier tasks. We compare its accuracy on new tasks with the accuracy of equal weighting.
 
-内部排版备注：
-We place this result in the last row to highlight our contribution.
+When there is a failure, report it directly.
 
-论文中应删除这类句子。表格中保留清楚的行名和必要图注即可。数据为何独立、证明假设是什么、计时涵盖什么，仍属于读者需要的科学信息。
+> The rule improves average accuracy across the evaluated tasks, while performance with one example per class decreases.
 
-## 浅 → 深 → 浅可以怎样落实
+The last sentence preserves information that changes the interpretation. There is no need to invent an alternative objective to defend the authors.
 
-- 方法论文：先说明实际瓶颈，再解释设计与验证，结尾说明设计在什么条件下带来什么能力。
-- 理论论文：先用直观例子说明问题，再进入定义、假设、定理与证明，结尾说明定理改变了怎样的理解。
-- 实证论文：先说明值得检验的判断，再交代测量、对照与分析，结尾总结观察带来的认识及边界。
-- 数据集论文：先说明当前难以研究的能力，再解释构建、标注与评估，结尾说明新增了什么研究可能。
+Remove an internal note such as "We place this result in the last row to highlight our contribution." Give the row a clear label and add a note if readers need help interpreting it. Keep information about data independence, proof assumptions, or what a timing measurement covers.
 
-这些路径不规定章节数量。读者可以逐步进入深度，同时每一个深层结论有足够条件支撑。
+## Move from intuition to technical detail and back
 
-## 摘要里的理论结果
+| Paper | Opening | Technical core | Ending |
+| --- | --- | --- | --- |
+| Method | A concrete bottleneck | Design and evaluation | The capability gained and the conditions it requires |
+| Theory | An intuitive example | Definitions, assumptions, theorem, and proof | How the theorem changes our understanding |
+| Empirical study | A judgment worth testing | Measurements, controls, and analysis | What the observations establish and where the inference stops |
+| Dataset | A capability that is hard to study | Construction, annotation, and evaluation | The new questions researchers can investigate |
 
-“大问题—小 gap—方法和结果—结论”也适用于理论：
-问题为何重要 → 现有理论未覆盖的具体条件 → 采用的分析思路、得到的命题及成立条件 → 该命题对原问题的意义。
+Let the argument determine the number of sections. Introduce prerequisites in time for each technical claim.
 
-没有实验的理论稿不需要虚构准确率结果。数据集稿则说明构建和验证带来的研究价值，避免将规模本身写成全部贡献。
+## Write a theoretical abstract
 
-## 相关工作比较表
+Explain why the problem matters, identify the conditions prior theory leaves open, give the analytical approach and proposition with its assumptions, and state what the result means for the original question.
 
-可选择“研究问题、核心思路、信息或假设要求、适用范围”等维度，按实际研究类型取舍。正文负责逐项解释最接近的工作，表内只保留简短信息。
+A proof can supply the result without an experiment. For a dataset paper, explain the research value of its construction and validation as well as its size.
 
-“未报告”表示原文没有该项说明，“不适用”表示该维度与工作无关，“未知”表示当前材料无法判断。任何一项都不能直接推断为该方法没有能力。定理条件、实现要求和实测性能应按各自证据比较。
+## Compare related work
 
-## 色觉差异与表格简洁
+Choose columns that help readers judge the work, such as the research question, key idea, required information, assumptions, and scope. Keep entries short and explain the closest papers in the text.
 
-三条结果曲线可同时采用不同颜色、实线/虚线/点划线和圆/方/三角标记。只有颜色不同的三条线，仍可能在灰度或某些色觉条件下混淆。
+- **Unreported** means the original source gives no value or statement for the item.
+- **Inapplicable** means the criterion does not apply to the work.
+- **Unknown** means the available material is insufficient to decide.
 
-长表可以分组指标、缩短重复名称，并把方法描述移到正文。单位、基准和必要的不确定性保留在表头或图注。不能因精简而隐藏不利条件，不能把难读的小字号当作主要压缩手段。
+None of these labels establishes that a method lacks a capability. Compare theorem assumptions, implementation requirements, and measured performance using the evidence appropriate to each.
 
-## 定义与时态服从科学含义
+## Keep figures and tables legible
 
-符号示例：
-For n scalar observations, we compute the mean as m = (1/n) Σᵢ₌₁ⁿ xᵢ, where xᵢ is observation i and n is the number of observations.
+For three curves, pair distinct colors with solid, dashed, and dotted lines and circle, square, and triangle markers. Check whether each curve remains recognizable in grayscale and under common color vision differences.
 
-也可以先定义 n 和 xᵢ，再写公式。检查的是读者能否理解符号，不是是否出现 where。图中若也报告同一均值，名称和符号应对应；若报告中位数，就不能为了统一改成 m。
+For a wide table, group metrics, shorten repeated labels, and move long method descriptions into prose. Keep units, baselines, and relevant uncertainty in headers or notes. Retain unfavorable conditions and use type readers can read at the final size.
 
-有合理时态转换的示例：
-We measured latency on a single device. Figure 2 shows the distribution of these measurements.
+## Define symbols and choose tenses deliberately
 
-第一句描述已完成的测量，第二句描述图当前呈现的内容。无需为“时态统一”强改成同一时态；设备、数字和结果仍须来自实际材料。
+> For $n$ scalar observations $x_1, \ldots, x_n$, we compute the mean $m = \frac{1}{n} \sum_{i=1}^{n} x_i$.
 
-## 有依据的分析与未决解释
+Here $x_i$ denotes observation $i$. A definition can precede or follow the equation. Use the same name and symbol when a figure shows the same mean. A median needs its own label.
 
-假设原始证据只显示小样本条件下性能降低，尚未分析原因，可以写：
-Performance decreases when fewer training examples are available. These results do not establish the cause of the decrease.
+> We measured latency on a single device. Figure 2 shows the distribution of these measurements.
 
-若提出解释，应标明假设及已有依据，不把“可能是过拟合”当作已完成的机制分析，也不为让语言更有力改成“这是由过拟合导致的”。
+The measurement is complete. The figure still shows it. Both tenses have a purpose. Verify the device, values, and figure against the source material.
+
+## Leave unresolved causes open
+
+If the only evidence is a loss with fewer training examples, describe that observation directly.
+
+> Performance decreases when fewer training examples are available. These results do not establish the cause of the decrease.
+
+If the authors suspect overfitting, identify the basis for that hypothesis and what would distinguish it from competing explanations. Keep it a hypothesis until the evidence warrants a stronger claim.

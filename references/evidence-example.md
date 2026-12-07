@@ -1,38 +1,38 @@
-# 从结果表写到摘要
+# From a results table to an abstract
 
-这是一个虚构的检索实验。方法、样本和数字都用于演示写作，不能当作真实研究结果引用。
+This retrieval study is fictional. Its methods, samples, and numbers are for writing practice only. Never cite them as findings.
 
-## 先读表
+## Read the table
 
-研究问题是“换用新的检索方法后，短查询和长查询的用户能否都更容易在第一条结果里找到答案？”
+**Research question.** Does the new retrieval method help users find an answer in the first result for both short and long queries?
 
-两个方法处理同一批查询。每条查询只看排在第一位的结果是否包含正确答案。预先按词数分组，1 到 3 个词算短查询，4 个词及以上算长查询。
+Both methods process the same queries. Count a hit when the first result contains the correct answer. Define the groups in advance. Short queries contain one to three words. Long queries contain four or more.
 
-| 证据 | 查询组 | 查询数 | 基线命中数 | 新方法命中数 | 命中率变化 |
+| Evidence | Query group | Queries | Baseline hits | New method hits | Change in hit rate |
 | --- | --- | ---: | ---: | ---: | ---: |
-| E1 | 短查询 | 100 | 70 | 80 | +10 个百分点 |
-| E2 | 长查询 | 100 | 90 | 86 | −4 个百分点 |
-| E3 | 全部 | 200 | 160 | 166 | +3 个百分点 |
+| E1 | Short | 100 | 70 | 80 | +10 percentage points |
+| E2 | Long | 100 | 90 | 86 | -4 percentage points |
+| E3 | All | 200 | 160 | 166 | +3 percentage points |
 
-E3 合并了 E1 和 E2 的查询。两组各有 100 条，所以总体命中率由 160/200 升至 166/200。汇总行和分组行使用同一批数据，不能当作三次独立验证。
+E3 pools the queries in E1 and E2. The overall hit rate rose from 160/200 to 166/200. The three rows describe the same sample at different levels of detail. Counting them as three independent tests would overstate the evidence.
 
-## 再定主张
+## Decide what the evidence supports
 
-| 候选表述 | 怎么处理 |
+| Candidate claim | Editorial decision |
 | --- | --- |
-| 新方法让两组查询都受益。 | E2 显示长查询命中率下降。删去“两组都受益”的说法。 |
-| 在这批查询中，新方法提高了总体命中率，短查询和长查询的变化方向相反。 | E1–E3 直接支持。适合作为摘要的主结论。 |
-| 新方法丢失了长查询里的关键信息。 | 表中没有记录错误原因。若值得追查，可以在讨论中说明还需要分析哪些失败案例。 |
-| 总体提升具有统计显著性。 | 只有分组计数，缺少逐条配对结果和检验信息。保留观测到的差值。 |
+| Both groups benefited. | Reject. E2 shows a decline for long queries. |
+| The overall hit rate rose in this sample, with gains for short queries and losses for long queries. | Keep. E1 through E3 support this as the main finding. |
+| The new method discards key information in long queries. | The table contains no analysis of why the method failed. A discussion could identify which errors would help test this explanation. |
+| The overall gain was statistically significant. | The table gives aggregate counts. It lacks paired outcomes and a test result. Report the observed difference. |
 
-## 写成一段英文摘要
+## Draft the abstract
 
 > A higher overall hit rate can conceal differences between short and long queries. We compared two retrieval methods on 100 short and 100 long queries, counting a hit when the first result contained the correct answer. The new method raised the overall hit rate from 80% to 83%. For short queries, the hit rate rose from 70% to 80%. For long queries, it fell from 90% to 86%. The overall gain in this sample therefore came from better results on short queries.
 
-第一句提出读表时容易遗漏的问题。第二句交代比较对象、样本和指标。中间三句依次对应 E3、E1 和 E2。末句回答开头的问题，范围限于这批查询。
+The opening sentence identifies the risk in reading the average alone. The second gives the comparison, sample, and outcome. The next three report E3, E1, and E2 in that order. The last sentence answers the opening question within the sample studied.
 
-## 自己试一次
+## Try the exercise
 
-只把上面的研究问题和表格交给 Codex，先让它写一段结果分析，再要求它把每个数字和判断对应到证据行。检查它有没有把“3 个百分点”写成“3%”、遗漏长查询的下降，或给下降编出一个未经检验的原因。
+Give the agent only the question and the table. Ask it to draft a results paragraph and then map each number and judgment to a row. Check whether it confused three percentage points with three percent, omitted the loss on long queries, or invented a reason for the loss.
 
-再问一句“如果实际使用时大部分都是长查询，你还会照搬这条总体结论吗？”这时需要知道实际查询的构成，以及两组命中率在新环境中是否仍然适用。把这两个条件写清楚，读者就能判断这项结果对自己的场景有多大用处。
+Then ask whether the same overall conclusion would hold in a setting where most queries are long. To answer, a reader needs the new mix of queries and a reason to expect the group-specific hit rates to carry over. Stating those conditions makes the result useful for a decision.

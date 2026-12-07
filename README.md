@@ -1,59 +1,85 @@
 # research-paper-writing
 
-我把自己在用 Codex 写论文的过程中反复遇到的问题，整理成了这个写作 skill。
+**English edition** · [Chinese original](https://github.com/BlueSocksFFF/research-paper-writing/tree/main) · [Download the English skill for Claude](https://github.com/BlueSocksFFF/research-paper-writing/raw/refs/heads/english/dist/research-paper-writing.zip)
 
-有时我只想让 Codex 改顺一句英文，改完再和结果表一对，才发现“平均有提升”变成了“在各个条件下都有提升”。还有些摘要把模型、数据集和实验列得很全，读到最后，我还是说不清这篇论文到底发现了什么。
+I built this skill from problems I kept running into while writing research papers with Codex.
 
-后来我把每次改稿时要提醒 Codex 的事记了下来。现在，写摘要前先找出最重要的发现，改结果段时把结论和表里的数字对上，交稿前再从读者的角度通读一遍。这个仓库收录了这些写作习惯，也保留了对我有启发的[文章和讨论](references/source-and-logic.md)。
+Sometimes I asked for a smoother sentence and got a stronger claim. "Improved on average" became "improved under every condition." Other times the abstract listed every model and dataset, but I still couldn't tell what the paper had found. I started keeping a record of the edits I kept asking for. Those notes became this skill.
 
-## 看一个例子
+The instructions, examples, and five reference guides in this branch are in English. They work without consulting the original Chinese notes. The skill defaults to English for new drafts and feedback, preserves the language of an existing manuscript, and follows explicit language requests.
 
-假设在一项检索实验里，新方法让短查询的命中率从 70% 升到 80%，长查询却从 90% 降到 86%。两组查询数量相同。下面的数据都来自[虚构练习](references/evidence-example.md)。
+## What one edit looks like
 
-**容易写过头的一句**
+In this [fictional retrieval study](references/evidence-example.md), the two groups have the same number of queries. The overall hit rate rises, but the direction of the change depends on query length.
+
+**Before**
 
 > The new method consistently improves retrieval accuracy across query lengths.
 
-**对照结果表后**
+**After checking the table**
 
 > The new method raised the overall hit rate from 80% to 83%. The hit rate rose by 10 percentage points for short queries but fell by 4 points for long queries.
 
-这里我会保留第二句。读者如果主要处理长查询，只看总体平均值就会做出不同的判断。
+I keep the second sentence because someone who mostly handles long queries might make a different decision after reading it.
 
-## 安装到 Codex
+## Install the English edition
 
-在终端里运行下面的命令，把本仓库克隆到个人技能目录。仓库根目录就有 [SKILL.md](SKILL.md)，无需安装额外依赖。
+Choose the instructions for your app. Both language editions use the name `research-paper-writing`. If you already have a customized copy, compare the files before replacing it.
+
+### Claude Code
+
+Run this command for a personal installation.
 
 ```sh
-git clone https://github.com/BlueSocksFFF/research-paper-writing.git "$HOME/.agents/skills/research-paper-writing"
+git clone --depth 1 --single-branch --branch english https://github.com/BlueSocksFFF/research-paper-writing.git "$HOME/.claude/skills/research-paper-writing"
 ```
 
-如果只想在一个论文项目里使用，可以在项目根目录把上面的目标路径换成 `.agents/skills/research-paper-writing`。已有同名 skill 时，先比较两个版本，保留自己的改动。目录说明见 [Codex 官方文档](https://developers.openai.com/codex/skills/)。
+For one project, run the command from its root and change the destination to `.claude/skills/research-paper-writing`. Open the project in Claude Code and try the following prompt.
 
-## 怎么用
+```text
+/research-paper-writing Check the abstract in main.tex against Table 2. Revise only the abstract. List any claims you cannot verify separately.
+```
 
-在 Codex 中打开论文项目，输入 `$research-paper-writing`，再说明要读哪些材料、改到什么程度。下面三条可以直接改成自己的文件名。
+See [Claude Code's skill documentation](https://code.claude.com/docs/en/skills) for locations and invocation.
 
-**从实验结果搭初稿**
+### Claude on the web or desktop
 
-> $research-paper-writing 读 results.md 和 figures/，用一句话概括最值得写的发现，标出支持它的图表和反例。先给我一份章节提纲，每节写清要回答的问题，等我看完再写正文。
+1. [Download the English ZIP](https://github.com/BlueSocksFFF/research-paper-writing/raw/refs/heads/english/dist/research-paper-writing.zip). It contains one folder named `research-paper-writing` with [SKILL.md](SKILL.md) and the five reference guides. It contains no scripts.
+2. Open **Customize → Skills** in Claude. Choose the option to upload a skill, select the ZIP, and enable it.
+3. Attach the manuscript or paste the relevant passage and evidence. Ask Claude to use the research-paper-writing skill for your specific edit.
 
-**只改摘要**
+Use the linked package for uploads. GitHub's general source archive adds a branch suffix to the folder name. See [Claude's guide to custom skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills).
 
-> $research-paper-writing 对照 main.tex 里的主结果表，只改英文摘要。保留影响结论的负结果。把你无法核实的说法单独列出来，别写进摘要。
+### Codex
 
-**投稿前复核**
+```sh
+git clone --depth 1 --single-branch --branch english https://github.com/BlueSocksFFF/research-paper-writing.git "$HOME/.agents/skills/research-paper-writing"
+```
 
-> $research-paper-writing 检查正文、附录和图表里的符号、数字、单位及交叉引用。按影响列出问题，给出文件位置和最小修改建议，先不要改文件。
+In Codex, start a request with `$research-paper-writing`. For a project installation, use `.agents/skills/research-paper-writing` in the repository root. See [Codex's skill documentation](https://developers.openai.com/codex/skills/).
 
-## 按需阅读
+## Three ways to use it
 
-| 我遇到的问题 | 对应材料 |
+**Start from results**
+
+> Read results.md and the figures directory. Give me one sentence stating the most useful finding, the evidence for it, and any exceptions. Draft an outline with one question per section. Wait for my feedback before writing the paper.
+
+**Polish a paragraph**
+
+> Edit only the paragraph below for clarity. Preserve the comparison group, numbers, and uncertainty. If you find a scientific ambiguity, point it out separately.
+
+**Review a submission**
+
+> Check the main text, appendix, figures, and tables for inconsistent symbols, numbers, units, and cross-references. Rank the issues by impact. Give a location and the smallest useful fix for each. Leave the files unchanged.
+
+## Read the guides
+
+| Question | Guide |
 | --- | --- |
-| 手里有实验和图表，第一段从哪里开始写？ | [从证据到整篇初稿](references/draft-from-scratch.md) |
-| 一张表能支持多强的结论？ | [从结果表写到摘要](references/evidence-example.md) |
-| 英文读着很顺，为什么读者仍然看不懂？ | [英文改写示例与边界](references/writing-examples.md) |
-| 改了一个符号，还有哪些地方要跟着查？ | [投稿前的一致性检查](references/submission-checks.md) |
-| 这些写作偏好从哪里来？ | [参考来源和取舍](references/source-and-logic.md) |
+| I have the results. What should I draft first? | [From evidence to a first draft](references/draft-from-scratch.md) |
+| How much can I claim from this table? | [From a results table to an abstract](references/evidence-example.md) |
+| Why is a fluent sentence still hard to follow? | [Writing examples](references/writing-examples.md) |
+| I changed one symbol. Where else should I look? | [Submission checks](references/submission-checks.md) |
+| Where did these preferences come from? | [Sources and editorial choices](references/source-and-logic.md) |
 
-这些是我在自己项目里用的默认做法。方法、理论、实证和数据集论文各有侧重，具体写法以研究证据、作者判断和投稿要求为准。文献原文、实验数据和最终结论仍需作者核实。
+These are defaults from my own writing projects. Methods, theory, empirical studies, and datasets call for different arguments. The author remains responsible for checking sources, data, and conclusions against the actual research and venue requirements.

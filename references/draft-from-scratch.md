@@ -1,32 +1,34 @@
-# 从证据到整篇初稿
+# Draft a paper from evidence
 
-用于研究材料已具备、需要从空白组织整篇论文的情形。先找到作者认可的证据、写作语言、投稿模板和既有稿件；未定事项留在对应阶段。作者已经审过的证据清单或骨架可以直接沿用。
+Use this workflow when the research materials are ready and the author wants a complete draft. Locate the evidence the author trusts, the target language, the venue template, and any existing text. Reuse an approved outline or evidence inventory. Resolve open questions when they affect the next piece of work.
 
-## 起稿顺序与审阅点
+## Drafting order and review points
 
-下表的天数是原帖安排，实际按产物划分阶段。写作次序与读者在成稿中看到的章节次序可以不同。
+The days refer to the source author's schedule. Treat each row as a deliverable and adapt the pace. Readers may encounter the sections in a different order.
 
-| 原帖安排 | 交给作者的产物 | 这一阶段检查什么 |
-|---|---|---|
-| 第 1 天 · 骨架（配图 2–3） | 建立可编辑稿，列章节标题，每节用两三条中文要点写清要回答的问题，把现有图表放在支持相应主张的位置。工作语言可随作者调整。 | 顺着标题和图表能否复述论证？哪一节缺少证据，哪两节在说同一件事？ |
-| 第 2–3 天 · 方法与实验（配图 4–5） | 从掌握最扎实的材料先写。定义对象和比较条件，解释关键公式的含义；把主结果、对照和实现细节写到可核查。 | 每张表的比较是否公平，每个结论是否对应现有结果？诊断论文写判别对象及对照，理论论文写假设、命题及证明。 |
-| 第 4 天 · 相关工作（配图 5–7） | 将最接近的研究按问题或路线组织。每组先写共同问题，再用代表性原文交代前人已回答什么，接着说明本文多回答哪一步。 | 这个区别能否指到前人的具体结论和本文的一处证据？ |
-| 第 5 天 · 引言（配图 7–8） | 先从结果提炼贡献，再倒推引言。成稿让读者依次理解问题、重要性、已有工作的进展、剩余疑问和本文的回答。 | 只读引言能否说出核心问题、此前已知什么、本文改变了什么判断？ |
-| 第 6 天 · 摘要与结论（配图 9–10） | 从引言各段的主题句起草摘要，再压缩成独立可读的一段。结论直接回答开头的问题，交代意义和适用条件。 | 摘要中最强的动词在正文有多强的证据？结论是否给读者留下一条可以使用的认识？ |
-| 第 7 天 · 成稿复核（配图 10–11） | 生成实际提交格式，通读排版后的稿件。核对图表引用、书目、页数与拼写，删合重复展示，保留会改变解释的反例和失败。 | 只读标题、摘要、主图和结论，得到的认识是否与完整结果一致？ |
+| Stage | What to give the author | What to check |
+| --- | --- | --- |
+| Day 1. Outline (panels 2-3) | Create an editable draft. Give each section a heading and two or three bullets in the working language. State the question it answers. Place existing figures and tables beside the claims they support. | Can you retell the argument from the headings and figures? Which section lacks evidence? Where do two sections repeat each other? |
+| Days 2-3. Methods and results (panels 4-5) | Start with the best-understood material. Define the objects and comparisons, explain the key equations, and document the main results, controls, and implementation. For a diagnostic study, define what the test distinguishes. For theory, write assumptions, propositions, and proofs. | Are the comparisons fair? Can readers trace every conclusion to a result or a proof? |
+| Day 4. Related work (panels 5-7) | Group the closest papers by question or approach. Explain the shared problem, what representative primary sources established, and the precise step this paper adds. | Can you point to a specific finding in a prior paper and the corresponding evidence in this one? |
+| Day 5. Introduction (panels 7-8) | Work back from the results to the contribution. Introduce the problem, its importance, prior progress, the remaining question, and this paper's answer. | Can a reader explain the question, what was known, and what changed after reading the introduction alone? |
+| Day 6. Abstract and conclusion (panels 9-10) | Use the topic sentences from the introduction to draft a stand-alone abstract. Answer the opening question in the conclusion and state the implications and conditions. | Does the evidence support the strongest verb in the abstract? What can a reader take away from the conclusion? |
+| Day 7. Final review (panels 10-11) | Render the submission format and read the result. Check figure and table references, bibliography, page count, and spelling. Combine duplicate displays. Retain counterexamples and failures that affect interpretation. | Do the title, abstract, main figure, and conclusion tell the same story as the complete results? |
 
-### 论文题名
+## Choose a title
 
-原帖第 1 天列的是章节标题。作者没有给整篇论文的题名单独排期。以下是本子流程的编辑建议：
+The original schedule starts with section headings. These additional checkpoints help the paper title keep pace with the argument.
 
-- **搭骨架时用工作标题。** 有旧题可暂时沿用。新稿写一个能识别研究对象和核心问题的暂名即可。
-- **引言的贡献段写清后重看题名。** 检查题名让读者预期的是一种方法、一项解释、一个理论结果，还是一组测量；正文要能兑现这个预期。
-- **摘要和结论完成时定稿。** 把题名与摘要的主要发现并排读，核对研究对象、贡献和适用范围。若投稿系统要求提前注册题名，以实际截止要求为准。
+1. **Use a working title with the outline.** Keep an existing title provisionally or name the research object and the main question.
+2. **Revisit it after the contribution paragraph.** Does it promise a method, an explanation, a theoretical result, or a measurement? Check that the body delivers what readers will expect.
+3. **Finalize it with the abstract and conclusion.** Read the title beside the main finding. Check the object, contribution, and scope. Follow any earlier title registration deadline.
 
-### 按作者的审阅节奏工作
+## Match the author's review process
 
-作者要求“完成一步，给我解释和检查一步”时，一次只交付当前阶段。展示实际写出的文字、图表或可编辑稿，说明本步的写作选择、查过的证据，并指出一个最值得作者判断的问题。收到反馈后先处理这一阶段，再推进下一阶段。若作者明确要求一次写完全稿，按同样节点自查即可。
+If the author wants to review each step, deliver one stage at a time. Show the actual text, figures, or editable draft. Briefly explain the choices and evidence checked. Identify the decision that most needs the author's judgment and address the feedback before moving on.
 
-这套流程安排写作。实验数量、是否需要消融、摘要字数、相关文献篇数和润色工具由研究设计、投稿要求及作者决定。材料只能支撑较窄的结论时，把结论写在可支持的范围内，保留影响判断的负结果。
+If the author asks for the full draft in one pass, use the same checkpoints internally. Let the research design, author, and venue determine the number of experiments, ablations, citations, abstract length, and editing tools. Keep a narrow conclusion when that is all the evidence supports. Retain negative results that would change a reader's interpretation.
 
-来源为 Claire 的图文笔记。配图 1 交代实验已经完成；配图 2–11 给出写作顺序；配图 12 总结个人时间安排。逐阶段作者审阅和题名定稿节点是本子流程的适配。[Claire《如何一周肝完顶会论文》](https://www.xiaohongshu.com/explore/6b01197d0000000025008616)
+## Source
+
+The sequence draws on [Claire's account of drafting a conference paper in a week](https://www.xiaohongshu.com/explore/6b01197d0000000025008616), originally published in Chinese. Panel 1 explains that the experiments were complete, panels 2-11 give the writing order, and panel 12 describes the author's schedule. The title checkpoints and staged author review are adaptations for this skill.
